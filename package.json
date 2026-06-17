@@ -1,0 +1,16 @@
+{
+  "name": "sva-consults-backend",
+  "version": "1.0.0",
+  "description": "Contact form email API for SVA Consults",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  }
+}
